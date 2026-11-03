@@ -16,6 +16,11 @@ testing or a flight recorder for LLM agents: it captures every non-deterministic
 during a real run, then plays that run back exactly. You can debug failures, test prompt
 changes in CI, and compare model versions without paying for a single API call.
 
+
+
+https://github.com/user-attachments/assets/e159161b-7b6b-473c-b28f-cedd800372c6
+
+
 ---
 
 ## TL;DR
