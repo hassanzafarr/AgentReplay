@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <filter id="deskShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="0.8" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <!-- Dark desk squircle tile for high contrast in browser tab bar -->
+  <rect x="0" y="0" width="32" height="32" rx="7" fill="#1b1815" />
+  <rect x="0.5" y="0.5" width="31" height="31" rx="6.5" fill="none" stroke="#3b352c" stroke-width="1" />
+
+  <!-- The Manila Punch Card with top-left diagonal cut corner -->
+  <g filter="url(#deskShadow)">
+    <path d="M 9.5 4 
+             H 26.5 A 2 2 0 0 1 28.5 6 
+             V 26 A 2 2 0 0 1 26.5 28 
+             H 5.5 A 2 2 0 0 1 3.5 26 
+             V 10 Z" 
+          fill="#EFE4C8" 
+          stroke="#C5B793" 
+          stroke-width="0.75" />
+
+    <!-- Card Type Stripe (Coral Red #A82E29) -->
+    <rect x="23" y="6" width="3" height="20" rx="0.5" fill="#A82E29" />
+
+    <!-- Hollerith Punched Holes spelling 'AR':
+         Col 1 = 'A' (Row 12 + Row 1)
+         Col 2 = 'R' (Row 11 + Row 9) -->
+    <!-- 'A' -->
+    <rect x="9.5" y="7.5" width="3.2" height="3.2" rx="0.5" fill="#14120F" />
+    <rect x="9.5" y="13.5" width="3.2" height="3.2" rx="0.5" fill="#14120F" />
+
+    <!-- 'R' -->
+    <rect x="15" y="9.5" width="3.2" height="3.2" rx="0.5" fill="#14120F" />
+    <rect x="15" y="21" width="3.2" height="3.2" rx="0.5" fill="#14120F" />
+  </g>
+</svg>

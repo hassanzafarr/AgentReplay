@@ -20,6 +20,16 @@ export const metadata: Metadata = {
   title: "AgentReplay — Trace Viewer & Diff",
   description:
     "Inspect and diff deterministic LangGraph agent traces. Record every impure input, replay offline at ~$0, and diff a new prompt/model against a baseline.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
 };
 
 // Run before paint to set the theme class — avoids a light/dark flash on load.
@@ -46,6 +56,9 @@ export default function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
       </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

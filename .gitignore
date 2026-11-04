@@ -42,6 +42,10 @@ dashboard/node_modules/
 dashboard/.next/
 dashboard/out/
 
+# Videos / local media
+*.mp4
+*.webm
+
 # Personal notes
 EXPLAINER.md
 
